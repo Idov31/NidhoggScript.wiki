@@ -12,4 +12,4 @@ NidhoggScript is a utility for [Nidhogg](https://github.com/Idov31/Nidhogg) that
 
 You can run NidhoggScript in two modes:
 - Compiling: Compile the file into nidhogg script file.
-- Verifying: Verify a compiled nidhogg script file.
+- Validating: Validate a compiled nidhogg script file.
